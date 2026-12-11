@@ -1,7 +1,6 @@
 # Fundamental Quandle Presentations from PD Codes
 
-This repository accompanies the research of Danish Ali on computing
-fundamental quandle presentations from planar diagram (PD) codes. It
+This repository accompanies the research of Fundamental quandle presentations from planar diagram codes and validation. It
 provides a dataset of presentations for prime knots with 3–16 crossings.
 
 ## Download the dataset
